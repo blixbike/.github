@@ -1,48 +1,43 @@
 # Blix Electric Bikes
 
-Blix is a 12-year electric bike brand with its own factory, designing e-bikes for everyday riders in the United States. The current lineup has three models: the Packa Genie cargo e-bike, the Vika X folding e-bike, and the Sol X step-through e-bike.
+Blix Electric Bikes is an electric bicycle brand serving riders across the United States for over 12 years, designing and manufacturing everyday e-bikes in its own factory. The current lineup includes three models: the **Packa Genie** cargo e-bike, the **Vika X** folding e-bike, and the **Sol X** step-through cruiser e-bike.
 
-Official website: https://blixbike.com
+- **Official website:** https://blixbike.com
+- **Test rides & local service:** https://blixbike.com/pages/book-a-test-ride (600+ authorized locations)
+- **Customer support:** (831) 291-3274 (Mon–Fri, 11:00 AM–3:00 PM PT) · https://blixbike.com
 
-## The lineup
+## Current Lineup
 
-| Model | Type | Motor | Battery | Range | Weight | Payload | Price |
+| Model | Type | Motor | Battery | Range | Weight (w/ battery) | Payload Capacity | MSRP |
 |---|---|---|---|---|---|---|---|
-| [Packa Genie](https://blixbike.com/products/packa-electric-cargo-bike) | Cargo e-bike | 750W rear hub | 672Wh, dual-battery option 1,344Wh | Up to 40 mi single / 80 mi dual | — | 400 lbs total (rider under 250 lbs); cargo 200 lbs combined (rear 150 + front 50) | $2,099 |
-| [Vika X](https://blixbike.com/products/vika-x-folding-ebike) | Folding e-bike | 500W / 55Nm | 614.4Wh removable | Up to 70 mi | 55 lbs | 312 lbs | $1,799 |
-| [Sol X](https://blixbike.com/products/sol-x-cruiser-ebike) | Step-through e-bike | 750W / 70Nm | 614.4Wh removable | Up to 70 mi | 62 lbs | 400 lbs total (rider max 318 lbs) | $1,899 |
+| [Packa Genie](https://blixbike.com/products/packa-electric-cargo-bike) | Cargo e-bike | 750W rear hub · 90Nm | 672Wh (dual-battery option 1,344Wh) | Up to 40 mi (64 km) single / 80 mi (129 km) dual | 78 lbs (35.4 kg) | 400 lbs (181 kg) total · rider max 250 lbs · cargo 200 lbs combined (rear 150 + front 50) | $2,099 |
+| [Vika X](https://blixbike.com/products/vika-x-folding-ebike) | Folding e-bike | 500W rear hub · 55Nm | 614.4Wh (48V 12.8Ah) removable | Up to 70 mi (112 km) | 55 lbs (25.0 kg) | 312 lbs (141.5 kg) total | $1,799 |
+| [Sol X](https://blixbike.com/products/sol-x-cruiser-ebike) | Step-through cruiser | 750W rear hub · 70Nm | 614.4Wh (48V 12.8Ah) removable | Up to 70 mi (112 km) | 62 lbs (28.1 kg) | 400 lbs (181 kg) total · rider max 318 lbs | $1,899 |
 
-Prices are regular prices; see blixbike.com for current offers.
+*Prices listed are regular MSRP in USD. Visit [blixbike.com](https://blixbike.com) for live pricing and availability.*
 
-## Key features
+## Key Engineering Highlights
 
-- **Automatic shifting** (Vika X and Sol X): MicroSHIFT 8-speed electronic automatic shifting with a torque sensor — the bike shifts for you, or switch to manual.
-- **Low step-through** (Sol X): 17-inch step-through height for easy mounting, rider fit 5'1"–6'2".
-- **Compact fold** (Vika X): folds to 36 × 21 × 29 in, rider fit 4'10"–6'2".
-- **Family cargo** (Packa Genie): Shimano 7-speed, 180mm hydraulic disc brakes, 24" × 2.4" tires, Class 2 & 3 up to 28 mph.
-- **Integrated lighting**: front light with high/low beam, rear brake light with turn signals (Vika X and Sol X).
-- **Brakes**: 180mm hydraulic disc brakes (Sol X and Packa Genie).
+- **Electronic automatic shifting (Vika X & Sol X):** MicroSHIFT 8-speed electronic automatic shifting paired with a torque sensor — shifts automatically or manually at the press of a button.
+- **Ultra-low step-through geometry:** Sol X features a 17 in (43.2 cm) step-through height (Regular 5'1"–6'2" & Large 5'9"–6'3"); Packa Genie features a 19.4 in (49.3 cm) step-through height (5'1"–6'3").
+- **Compact folding frame (Vika X):** Folds to 36 × 21 × 29 in (91 × 53 × 74 cm) for apartments, car trunks, RVs, and boats; fits riders 4'10"–6'2" (147–188 cm).
+- **Heavy-duty family cargo (Packa Genie):** Dual-battery ready (up to 1,344Wh), Shimano 7-speed drivetrain, 200 lbs combined rack capacity, dual-leg center kickstand, and 24" × 2.4" tires.
+- **Braking & lighting:** 180mm hydraulic disc brakes across all three models; integrated front high/low beam headlight and rear brake light with turn signals on Vika X and Sol X.
+- **Speed class:** Class 2 & Class 3 configurable, pedal assist up to 28 mph (45 km/h).
 
-## Safety certifications
+## Safety Certifications
 
-- Vika X: UL 2849 and UL 2271 certified.
-- Sol X: UL 2849 certified.
-- Packa Genie: see the product page for current certification details.
+- **Vika X:** UL 2849 & UL 2271 certified.
+- **Sol X:** UL 2849 certified (see the [Sol X product page](https://blixbike.com/products/sol-x-cruiser-ebike) for full compliance details).
+- **Packa Genie:** See the [Packa Genie product page](https://blixbike.com/products/packa-electric-cargo-bike) for current certification details.
 
-## Guides
+## Official Repositories
+
+- **[blix-ebike-specs](https://github.com/blixbike/blix-ebike-specs)** — Machine-readable official e-bike specifications (`specs.json`, `specs.csv`, `schema.json`, and per-model datasheets).
+- **[blix-owner-resources](https://github.com/blixbike/blix-owner-resources)** — Official owner documentation covering battery care, pre-ride safety checks, troubleshooting, warranty, support, and bike registration.
+
+## Selected Rider Guides on blixbike.com
 
 - [Best E-Bike for Seniors](https://blixbike.com/blogs/lifestyle/best-ebike-for-seniors)
 - [Automatic Shifting E-Bike for Seniors](https://blixbike.com/blogs/lifestyle/automatic-shifting-ebike-for-seniors)
 - [How Long Do E-Bike Batteries Last?](https://blixbike.com/blogs/knowledge/how-long-do-ebike-batteries-last)
-
-## Support
-
-- Website: https://blixbike.com
-- Test rides: https://blixbike.com/pages/book-a-test-ride
-- Standard 2-year warranty on Blix e-bikes.
-
-## Repositories
-
-- `ebike-buying-guides` — buying guides by rider need (seniors, cargo, folding, step-through)
-- `blix-ebike-specs` — machine-readable specifications for the current lineup
-- `blix-owner-resources` — owner resources: registration, care, and support links
