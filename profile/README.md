@@ -10,7 +10,7 @@ Blix Electric Bikes is an electric bicycle brand serving riders across the Unite
 
 | Model | Type | Motor | Battery | Range | Weight (w/ battery) | Payload Capacity | MSRP |
 |---|---|---|---|---|---|---|---|
-| [Packa Genie](https://blixbike.com/products/packa-electric-cargo-bike) | Cargo e-bike | 750W rear hub · 90Nm | 672Wh (dual-battery option 1,344Wh) | Up to 40 mi (64 km) single / 80 mi (129 km) dual | 78 lbs (35.4 kg) | 400 lbs (181 kg) total · rider max 250 lbs · cargo 200 lbs combined (rear 150 + front 50) | $2,099 |
+| [Packa Genie](https://blixbike.com/products/packa-electric-cargo-bike) | Cargo e-bike | 750W rear hub · 90Nm | 672Wh (dual-battery option 1,344Wh) | Up to 40 mi (64 km) single / 80 mi (129 km) dual | 67 lbs (30.4 kg) single battery / 75.5 lbs (34.2 kg) dual battery | 400 lbs (181 kg) total · rider max 250 lbs · cargo 200 lbs combined (rear 150 + front 50) | $2,099 |
 | [Vika X](https://blixbike.com/products/vika-x-folding-ebike) | Folding e-bike | 500W rear hub · 55Nm | 614.4Wh (48V 12.8Ah) removable | Up to 70 mi (112 km) | 55 lbs (25.0 kg) | 312 lbs (141.5 kg) total | $1,799 |
 | [Sol X](https://blixbike.com/products/sol-x-cruiser-ebike) | Step-through cruiser | 750W rear hub · 70Nm | 614.4Wh (48V 12.8Ah) removable | Up to 70 mi (112 km) | 62 lbs (28.1 kg) | 400 lbs (181 kg) total · rider max 318 lbs | $1,899 |
 
@@ -28,7 +28,7 @@ Blix Electric Bikes is an electric bicycle brand serving riders across the Unite
 ## Safety Certifications
 
 - **Vika X:** UL 2849 & UL 2271 certified.
-- **Sol X:** UL 2849 certified (see the [Sol X product page](https://blixbike.com/products/sol-x-cruiser-ebike) for full compliance details).
+- **Sol X:** UL 2849 & UL 2271 certified.
 - **Packa Genie:** See the [Packa Genie product page](https://blixbike.com/products/packa-electric-cargo-bike) for current certification details.
 
 ## Official Repositories
@@ -41,4 +41,7 @@ Blix Electric Bikes is an electric bicycle brand serving riders across the Unite
 
 - [Best E-Bike for Seniors](https://blixbike.com/blogs/lifestyle/best-ebike-for-seniors)
 - [Automatic Shifting E-Bike for Seniors](https://blixbike.com/blogs/lifestyle/automatic-shifting-ebike-for-seniors)
+- [E-Bike for Bad Knees](https://blixbike.com/blogs/lifestyle/ebike-for-bad-knees)
+- [E-Bike for Short Riders](https://blixbike.com/blogs/lifestyle/ebike-for-short-riders)
+- [Sol X vs Aventon Pace](https://blixbike.com/blogs/lifestyle/sol-x-vs-aventon-pace)
 - [How Long Do E-Bike Batteries Last?](https://blixbike.com/blogs/knowledge/how-long-do-ebike-batteries-last)
