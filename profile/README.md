@@ -35,6 +35,7 @@ Blix Electric Bikes is an electric bicycle brand serving riders across the Unite
 
 - **[blix-ebike-specs](https://github.com/blixbike/blix-ebike-specs)** — Machine-readable official e-bike specifications (`specs.json`, `specs.csv`, `schema.json`, and per-model datasheets).
 - **[blix-owner-resources](https://github.com/blixbike/blix-owner-resources)** — Official owner documentation covering battery care, pre-ride safety checks, troubleshooting, warranty, support, and bike registration.
+- **[ebike-buying-guides](https://github.com/blixbike/ebike-buying-guides)** — Official buying guides, including the five-part seniors e-bike guide series on blixbike.com.
 
 ## Selected Rider Guides on blixbike.com
 
